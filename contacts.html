@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>गोकुळधाम सोसायटी</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-title="titleContacts">
+  <a class="skip-link" href="#main" data-i18n="skip">मुख्य मजकुराकडे जा</a>
+
+  <header class="site-header sticky-top">
+    <div class="lang-bar">
+      <div class="container d-flex justify-content-center gap-2" role="group" aria-label="भाषा / Language">
+        <button type="button" class="btn" data-lang="mr" lang="mr" aria-pressed="false">मराठी</button>
+        <button type="button" class="btn" data-lang="hi" lang="hi" aria-pressed="false">हिंदी</button>
+        <button type="button" class="btn" data-lang="en" lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html" data-society="shortName">गोकुळधाम सोसायटी</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" data-i18n-aria="menu" aria-label="मेनू">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="main-nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="./index.html" data-i18n="navHome">मुख्यपृष्ठ</a></li>
+            <li class="nav-item"><a class="nav-link" href="./rules.html" data-i18n="navRules">नियम</a></li>
+            <li class="nav-item"><a class="nav-link" href="./committee.html" data-i18n="navCommittee">समिती</a></li>
+            <li class="nav-item"><a class="nav-link active" href="./contacts.html" aria-current="page" data-i18n="navContacts">संपर्क व अर्ज</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container py-4">
+      <h1 class="mb-3" data-i18n="titleContacts">आपत्कालीन संपर्क व अर्ज</h1>
+
+      <section class="mb-4" id="emergency">
+        <h2 class="section-title text-danger" data-i18n="helplines">आपत्कालीन हेल्पलाइन</h2>
+        <ul class="list-group emergency" id="emergency-list"></ul>
+      </section>
+
+      <section id="forms">
+        <h2 class="section-title" data-i18n="forms">डाउनलोड करण्यायोग्य अर्ज</h2>
+        <ul class="list-group" id="form-list"></ul>
+      </section>
+  </main>
+
+  <footer class="py-3 mt-4">
+    <div class="container text-center">&copy; <span id="year"></span> <span data-society="shortName"></span>. <span data-i18n="footer">सर्व हक्क राखीव.</span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="./js/translations.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
